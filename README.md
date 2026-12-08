@@ -198,7 +198,6 @@ Include classification report here
 
 ### New Sample Data Prediction
 Include your sample input and output here
-<img width="399" height="116" alt="image" src="https://github.com/user-attachments/assets/395e3974-92d6-4483-9874-364cf9b3458c" />
 
 
 ## RESULT
